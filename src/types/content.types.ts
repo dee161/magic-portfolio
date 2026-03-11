@@ -238,3 +238,14 @@ export interface Gallery extends BasePageConfig {
     orientation: string;
   }>;
 }
+
+/**
+ * Contact page configuration.
+ * @description Configuration for the Contact page.
+ */
+export interface Contact extends BasePageConfig {}
+
+/**
+ * Simple page configuration for one-off pages such as events.
+ */
+export interface SimplePage extends BasePageConfig {}

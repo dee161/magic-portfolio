@@ -22,6 +22,8 @@ const routes: RoutesConfig = {
   "/work": true,
   "/blog": true,
   "/gallery": true,
+  "/contact": true,
+  "/devfest": true,
 };
 
 const display: DisplayConfig = {

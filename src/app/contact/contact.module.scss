@@ -1,0 +1,72 @@
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+/* style inputs using global selectors since they come from Once UI component */
+:global(input) {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--neutral-alpha-medium);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: var(--background-alpha);
+  color: var(--neutral-on-background);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+:global(input:focus) {
+  outline: none;
+  border-color: var(--brand-alpha-strong);
+  box-shadow: 0 0 0 3px var(--brand-alpha-10);
+}
+
+.textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--neutral-alpha-medium);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: var(--background-alpha);
+  color: var(--neutral-on-background);
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 150px;
+  resize: vertical;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--brand-alpha-strong);
+  box-shadow: 0 0 0 3px var(--brand-alpha-10);
+}
+
+.button {
+  margin-top: 1rem;
+}
+
+.success {
+  color: var(--success);
+  margin-top: 1rem;
+}
+
+.error {
+  color: var(--error);
+  margin-top: 1rem;
+}
+
+.form {
+  width: 100%;
+}
